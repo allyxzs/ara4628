@@ -1,0 +1,10 @@
+name: ara4628
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Maker Woodworking Guide — Interactive maker woodworking guide with educational guidance, myths and truths and FAQs (ARA 4628, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4628:
+    main: src/main.cr
